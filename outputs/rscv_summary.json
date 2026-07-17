@@ -1,0 +1,17 @@
+{
+  "c1_unbiased": {
+    "ok": true,
+    "max_EC": 1.8041124150158794e-16
+  },
+  "c1_variance_reduction": {
+    "ok": true,
+    "max_two_method_err": 7.275957614183426e-12
+  },
+  "c1_neg_control": {
+    "ok": true,
+    "EC_nonpotential": -0.5570008296785964
+  },
+  "c2_subspace": {
+    "ok": true
+  }
+}
