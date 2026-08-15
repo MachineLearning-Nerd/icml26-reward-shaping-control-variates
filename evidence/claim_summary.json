@@ -1,0 +1,21 @@
+{
+  "paper": "potpaozpjv",
+  "paper_source": "OpenReview:potpaozpjv",
+  "repository": "icml26-reward-shaping-control-variates",
+  "claims": {
+    "C1": {
+      "status": "VERIFIED_SCOPED_TABULAR_EXACT",
+      "promoted": true
+    },
+    "C2": {
+      "status": "VERIFIED_SCOPED_OPERATIONAL_NOT_FORMAL_THEOREM",
+      "promoted": true
+    },
+    "paper_level_empirical": {
+      "status": "BLOCKED_OUT_OF_SCOPE",
+      "promoted": false
+    }
+  },
+  "score_claim": false,
+  "official_author_endorsement": false
+}

@@ -1,7 +1,7 @@
 {
   "c1_unbiased": {
     "ok": true,
-    "max_EC": 1.8041124150158794e-16
+    "max_EC": 1.942890293094024e-16
   },
   "c1_variance_reduction": {
     "ok": true,

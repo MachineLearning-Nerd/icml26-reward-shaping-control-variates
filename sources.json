@@ -1,0 +1,35 @@
+{
+  "paper": {
+    "title": "Reward Shaping Control Variates for Off-Policy Evaluation Under Sparse Rewards",
+    "authors": [
+      "Ritam Majumdar",
+      "Finale Doshi-Velez",
+      "Sonali Parbhoo"
+    ],
+    "identifier": "OpenReview:potpaozpjv",
+    "openreview": "https://openreview.net/forum?id=potpaozpjv",
+    "icml_downloads": "https://icml.cc/Downloads/2026",
+    "author_source": "https://openreview.net/profile?id=~Sonali_Parbhoo2",
+    "access_note": "The final OpenReview page required browser verification during the audit; the official ICML listing and author profile confirmed the title, venue, and final author order."
+  },
+  "indexed_evidence": {
+    "url": "https://openreview.net/forum?id=NruZbloyFB",
+    "status": "ancillary indexed record with same title; not substituted for the final ICML record"
+  },
+  "official_source": {
+    "status": "not_identified",
+    "url": null,
+    "commit": null,
+    "note": "No official author implementation or released dataset was identified during the repository audit."
+  },
+  "campaign_evidence": {
+    "producer": "repro/src/run_rscv.py",
+    "summary": "outputs/rscv_summary.json",
+    "fixed_command": "python repro/src/run_rscv.py && python -m pytest -q repro/tests"
+  },
+  "public_logbook": {
+    "url": "https://huggingface.co/spaces/DineshAI/potpaozpjv",
+    "status": "historical text-only provenance; no live judge score or author endorsement claimed"
+  },
+  "retrieved_at": "2026-08-15"
+}
